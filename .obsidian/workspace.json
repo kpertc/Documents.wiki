@@ -1,0 +1,148 @@
+{
+  "main": {
+    "id": "7859fe5cf7c403d0",
+    "type": "split",
+    "children": [
+      {
+        "id": "2bc4006e3c08780c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1ca8c59371ef0685",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0a3b5b280b6e4308",
+    "type": "split",
+    "children": [
+      {
+        "id": "52d47c2d897c197d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "69c996c0c4a2e5b5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "440e120ac81e76d2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "d5d776fcdd021e86",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "81018d6be640c960",
+    "type": "split",
+    "children": [
+      {
+        "id": "53d2cb10c0a10f64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4da7620bcd0ffafa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Home.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "28acba254d4fbafb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Home.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "6c3326f566f7dd78",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "3ab2b9010cdbe44b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Home.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "ribbon": {
+    "mostRecentAction": ""
+  },
+  "active": "1ca8c59371ef0685",
+  "lastOpenFiles": [
+    "Houdini.md",
+    "Home.md",
+    "Maya-Python-Programming.md"
+  ]
+}
